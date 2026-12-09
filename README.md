@@ -24,3 +24,10 @@ Open http://localhost:3000. For real suggestions, enter a Google AI Studio API k
 ## Deploy
 
 Run `npm run build` to verify production compilation. Push the project to a GitHub repository and import it into a host that supports Next.js server routes. Add the environment variables in the host's project settings. Use a separate provider key with an appropriate quota for a public demo. Keep `.env.local` out of Git.
+
+
+## Live demo walkthrough
+
+1. Open the [live app](https://campus-check-in-sourcecampus-check.vercel.app/) and choose **Okay** for a fictional check-in. Set stress to **4/5**, select **Exams**, and click **Save check-in**.
+2. Look for **Exams** under **Weekly patterns**. Click **Get AI suggestion** to see one action selected by Gemini using the mood, stress level, and tags. The optional journal note stays in the browser.
+3. Open **My history**, find the sample entry, and click **Edit**. Change the stress level, save, and reload to see the saved change in the same browser.
